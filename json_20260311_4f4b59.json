@@ -1,0 +1,37 @@
+{
+  "coletas": [
+    {
+      "id": 1,
+      "cliente": "João Silva",
+      "previsaoColeta": "2024-03-20",
+      "previsaoEntrega": "2024-03-25",
+      "dataEntrega": "",
+      "valorMercadoria": 1500.00,
+      "valorFrete": 150.00,
+      "status": "pendente",
+      "observacoes": "Cliente solicitou coleta até as 14h"
+    },
+    {
+      "id": 2,
+      "cliente": "Maria Oliveira",
+      "previsaoColeta": "2024-03-19",
+      "previsaoEntrega": "2024-03-22",
+      "dataEntrega": "2024-03-22",
+      "valorMercadoria": 3500.00,
+      "valorFrete": 89.90,
+      "status": "concluida",
+      "observacoes": "Entregue com sucesso"
+    },
+    {
+      "id": 3,
+      "cliente": "Carlos Santos",
+      "previsaoColeta": "2024-03-21",
+      "previsaoEntrega": "2024-03-24",
+      "dataEntrega": "",
+      "valorMercadoria": 5000.00,
+      "valorFrete": 210.50,
+      "status": "andamento",
+      "observacoes": "Coleta realizada, a caminho"
+    }
+  ]
+}
